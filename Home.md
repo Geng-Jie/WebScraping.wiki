@@ -11,7 +11,7 @@ Upwork divides freelancers into 11 groups by their fields. For the analysis resu
 
 ![Web and Mobile Development is the most popular category in Upwork.](https://github.com/Geng-Jie/WebScraping/blob/master/Upwork/category-percentage-in-upwork.png)
 
-But unfortunately, nearly almost people are hungry in Upwork. Only 5% of freelancers have earned $10K+. 88% has not earned even a penny yet, awful!
+But unfortunately, nearly almost people are hungry in Upwork. Only 5% of freelancers have earned $10K+. <b>88% has not earned even a penny yet, awful!</b>
 
 ![88% of Upwork freelancers have not earned even a penny.](https://github.com/Geng-Jie/WebScraping/blob/master/Upwork/earned-percentage-in-upwork.png)
 
