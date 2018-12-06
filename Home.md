@@ -1,3 +1,5 @@
+# Upwork $10K+ Freelancers
+
 It is commonly known that Upwork is the largest freelancer marketplace with 12 millions of freelancers and 5 millions of clients. Upwork once said that every year there are posted more than 3 million job and it costs about $1G+.
 
 As a new freelancer, I was interested at Upwork and signed up there, but my join was rejected miserably. I couldn't help myself from eager curiosity to know what kind of freelancers are working there and why not me.
@@ -88,5 +90,11 @@ Upwork is a place which makes millionaires. Let me introduce 4 millionaires from
 
 <b>Hourly Rate: </b>$60.00, <b>Skills: </b>Search Engine Optimization (SEO)
 
+
+# The most common names
+
+When I tried to find a freelancer by name, I found that there were so many names duplicated. The most common names are:
+
+Muhammad A.(42), Muhammad S.(23), Alexander K.(21), Michael S.(19), Alexander S.(19), Sergey S.(18), Alex S.(18), Alex M.(18), David M.(16) and Sergey K.(16).
 
 
