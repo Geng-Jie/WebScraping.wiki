@@ -1,6 +1,6 @@
 # Upwork $10K+ Freelancers
 
-It is commonly known that Upwork is the largest freelancer marketplace with 12 millions of freelancers and 5 millions of clients. Upwork once said that every year there are posted more than 3 million jobs and it costs about $1G+.
+It is commonly known that Upwork is the largest freelancer marketplace with 12 millions of freelancers and 5 millions of clients. Upwork once said that every year there are posted more than 3 million jobs and it costs about $1 billion.
 
 As a new freelancer, I was interested at Upwork and signed up there, but my join was rejected miserably. I couldn't help myself from eager curiosity to know what kind of freelancers are working there and why not me.
 
