@@ -62,9 +62,31 @@ And one interesting this about hour rate is that some freelancers prefer one nin
 Upwork is a place which makes millionaires. Let me introduce 4 millionaires from Upwork.
 
 ![](https://odesk-prod-portraits.s3.amazonaws.com/Users:stanjsmith:PortraitUrl_100?AWSAccessKeyId=AKIAIKIUKM3HBSWUGCNQ&Expires=2147483647&Signature=nX3GmY4PAdaQjnxQ8G8t%2F%2BPkFto%3D&TaMTn)
+
 <b>[Stanley S.](https://www.upwork.com/o/profiles/users/_~01e732ab0f277b781b/)</b> from the United States. 
 
 <b>Hourly Rate: </b>$150.00, <b>Skills: </b>Algorithms, Statistics, Image Processing, Machine Learning, Mathematics, Digital Signal Processing, C#, Physics, Artificial Neural Networks, Artificial Intelligence
+
+
+![](https://odesk-prod-portraits.s3.amazonaws.com/Users:prolinux:PortraitUrl_100?AWSAccessKeyId=AKIAIKIUKM3HBSWUGCNQ&Expires=2147483647&Signature=ex1Gf3p3k4DniBPq5aElXalPde4%3D&1540252939210081&Zzfnt)
+
+[Serhii B.](https://www.upwork.com/o/profiles/users/_~01be039bd97d9af040/) from Ukraine
+
+<b>Hourly Rate: </b>$88.89, <b>Skills: </b>DevOps, Ruby, Ruby on Rails, Linux System Administration, FreeBSD, Ubuntu, Amazon Web Services, MySQL Administration, MongoDB, Nginx
+
+
+![](https://odesk-prod-portraits.s3.amazonaws.com/Users:dnikitin:PortraitUrl_100?AWSAccessKeyId=AKIAIKIUKM3HBSWUGCNQ&Expires=2147483647&Signature=7Bxh9SIAvw%2BL0lxi0y%2FW1KcZABM%3D&1NNAL)
+
+[Demid N.](https://www.upwork.com/o/profiles/users/_~010a2d6eaa83e4f413/) from Russia.
+
+<b>Hourly Rate: </b>$50, <b>Skills: </b>JavaScript, AJAX, Dojo Toolkit, Node.js, Sass, HTML5, Java, Spring Framework, MongoDB, AngularJS
+
+
+![](https://odesk-prod-portraits.s3.amazonaws.com/Users:pfpseo:PortraitUrl_100?AWSAccessKeyId=AKIAIKIUKM3HBSWUGCNQ&Expires=2147483647&Signature=eolpJHJhfZQYCDUMh673%2BkHGdJY%3D&9f00L)
+
+[Matt W.](https://www.upwork.com/fl/mattwatson) from the United States.
+
+<b>Hourly Rate: </b>$60.00, <b>Skills: </b>Search Engine Optimization (SEO)
 
 
 
