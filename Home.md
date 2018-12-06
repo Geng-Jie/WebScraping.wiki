@@ -51,6 +51,7 @@ The mean hourly rate is 28.75$/h.
 ![](https://github.com/Geng-Jie/WebScraping/blob/master/Upwork/analyse/HourlyRate_Histogram.png)
 
 English countries have the highest rates.
+
 ![](https://github.com/Geng-Jie/WebScraping/blob/master/Upwork/analyse/hourlyRate_Countries.png)
 
 Legal has the highest hour rate. You can see how much money freelancers from countries want in <a href="https://github.com/Geng-Jie/WebScraping/tree/master/Upwork/analyse/">hourlyRate_category_*.png</a> files.
