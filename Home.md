@@ -1,1 +1,70 @@
-Welcome to the WebScraping wiki!
+It is commonly known that Upwork is the largest freelancer marketplace with 12 millions of freelancers and 5 millions of clients. Upwork once said that every year there are posted more than 3 million job and it costs about $1G+.
+
+As a new freelancer, I was interested at Upwork and signed up there, but my join was rejected miserably. I couldn't help myself from eager curiosity to know what kind of freelancers are working there and why not me.
+
+I scraped some data of $10K+ freelancers from Upwork and analysed it. From it, I found somewhat surprising result.
+
+# Most of Freelancers are HUNGRY in Upwork!
+Upwork divides freelancers into 11 groups by their fields. For the analysis result, the most popular category is Web and Mobile development.
+
+![Web and Mobile Development is the most popular category in Upwork.](https://github.com/Geng-Jie/WebScraping/blob/master/Upwork/category-percentage-in-upwork.png)
+
+But unfortunately, nearly almost people are hungry in Upwork. Only 5% of freelancers have earned $10K+. 88% has not earned even a penny, awful.
+
+![88% of upwork freelancers have not earned even a penny.](https://github.com/Geng-Jie/WebScraping/blob/master/Upwork/earned-percentage-in-upwork.png)
+
+# Half of $10K+ upwork freelancers are from the United States, Philippines and India.
+Here shows the top 10 countries.
+
+![](https://github.com/Geng-Jie/WebScraping/blob/master/Upwork/analyse/top10_country_population_bar.png)
+
+![](https://github.com/Geng-Jie/WebScraping/blob/master/Upwork/analyse/top10_country_population_pie.png)
+
+## Russian freelancers has earned the most on average.
+![](https://github.com/Geng-Jie/WebScraping/blob/master/Upwork/analyse/top10_country_avgEarned.png)
+
+
+
+# Wordpress is the most popular skills
+Here shows what 20 skills are mostly used by $10K+ freelancers.
+
+![](https://github.com/Geng-Jie/WebScraping/blob/master/Upwork/analyse/top20skills.png)
+
+# Category Analysis
+How many freelancers are there in each category? How much does each category earns on average? Let's see it.
+
+## Web/Mobile Software and Legal are the most earning categories.
+![](https://github.com/Geng-Jie/WebScraping/blob/master/Upwork/analyse/category_avg.png)
+
+
+## Web and Mobile, Writing, Design categories covers 2/3 of total $10K+ freelancers.
+
+![](https://github.com/Geng-Jie/WebScraping/blob/master/Upwork/analyse/category_pie.png)
+
+
+# Hourly Rate analysis
+Hourly rate of $10K+ freelancers is distributed widely from $3/h to $1000/h.
+The mean hourly rate is 28.75$/h.
+
+![](https://github.com/Geng-Jie/WebScraping/blob/master/Upwork/analyse/HourlyRate_Histogram.png)
+
+English countries has the highest rates.
+![](https://github.com/Geng-Jie/WebScraping/blob/master/Upwork/analyse/hourlyRate_Countries.png)
+
+Legal has the highest hour rate. You can see how much money freelancers from countries want in <a href="https://github.com/Geng-Jie/WebScraping/tree/master/Upwork/analyse/">hourlyRate_category_*.png</a> files.
+![](https://github.com/Geng-Jie/WebScraping/blob/master/Upwork/analyse/hourlyRate_category.png)
+
+The highest hour rate is 999$/h and 2 freelancers from the United States have it. They are [Steven Alexander Y.](https://www.upwork.com/fl/steve) and [Debra P.](https://www.upwork.com/freelancers/~01c0903c3af6d03cca).
+
+And one interesting this about hour rate is that some freelancers prefer one ninth values such as 11.11$/h(230 freelancers), 22.22$/h(171 freelancers), 33.33$/h(103 freelancers), and so on. What do you say about this? Are they simply like same-digit numbers or do they work 9 hours a day? I am not sure but majority of them are from India, Pakistan and Philippines.
+
+# Millionaires from Upwork
+Upwork is a place which makes millionaires. Let me introduce 4 millionaires from Upwork.
+
+![](https://odesk-prod-portraits.s3.amazonaws.com/Users:stanjsmith:PortraitUrl_100?AWSAccessKeyId=AKIAIKIUKM3HBSWUGCNQ&Expires=2147483647&Signature=nX3GmY4PAdaQjnxQ8G8t%2F%2BPkFto%3D&TaMTn)
+<b>[Stanley S.](https://www.upwork.com/o/profiles/users/_~01e732ab0f277b781b/)</b> from the United States. 
+
+<b>Hourly Rate: </b>$150.00, <b>Skills: </b>Algorithms, Statistics, Image Processing, Machine Learning, Mathematics, Digital Signal Processing, C#, Physics, Artificial Neural Networks, Artificial Intelligence
+
+
+
