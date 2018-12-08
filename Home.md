@@ -7,7 +7,7 @@ As a new freelancer, I was interested at Upwork and signed up there, but my join
 I scraped some data of $10K+ freelancers from Upwork and analyzed it. From it, I found a somewhat surprising result.
 
 # Most of the Freelancers are HUNGRY in Upwork!
-Upwork divides freelancers into 11 groups by their fields. For the analysis result, the most popular category is Web and Mobile development.
+Upwork divides freelancers into 11 groups by their fields. According to the analysis result, the most popular category is Web and Mobile development.
 
 ![Web and Mobile Development is the most popular category in Upwork.](https://github.com/Geng-Jie/WebScraping/blob/master/Upwork/category-percentage-in-upwork.png)
 
